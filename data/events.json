@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-11-30T18:22:58-05:00",
+  "updated_at": "2026-12-01T05:49:32-05:00",
   "events": [
-    {
-      "title": "Museum Closed",
-      "date": "2026-11-30",
-      "date_label": "Nov 30",
-      "time": "",
-      "area": "Manhattan",
-      "borough": "Manhattan",
-      "venue": "Children's Museum of Manhattan",
-      "age_group": "0-5",
-      "genre": "Other",
-      "price_type": "paid",
-      "description": "Museum Closed November 30 Closure",
-      "source": "Children's Museum of Manhattan",
-      "url": "https://cmom.org/event/museum-closed-11302026/",
-      "image": ""
-    },
     {
       "title": "Holiday Circle Time with Ida Metsberg",
       "date": "2026-12-01",
@@ -847,6 +831,22 @@
       "description": "My Paper Scarf December 15 @ 2:45 pm - 3:45 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/my-paper-scarf/2026-12-15/",
+      "image": ""
+    },
+    {
+      "title": "Snowy Window Card Collage",
+      "date": "2026-12-16",
+      "date_label": "Dec 16",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Snowy Window Card Collage December 16 @ 10:30 am - 12:30 pm Snowy Window Card Collage Makerspace Cut, paste, collage, and color a cozy card and envelope using natural materials and mixed media – then gift it to someone you love.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/snowy-window-card-collage/2026-12-16/",
       "image": ""
     }
   ]
