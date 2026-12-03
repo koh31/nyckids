@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:34:25-05:00",
+  "updated_at": "2026-12-03T16:31:31-05:00",
   "events": [
     {
       "title": "Winter Wooden Cottage Scenes",
@@ -847,6 +847,38 @@
       "description": "Winter Metropolis December 17 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and joyful holiday scenes that reflect this special time of the year!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-17/",
+      "image": ""
+    },
+    {
+      "title": "My Paper Scarf",
+      "date": "2026-12-17",
+      "date_label": "Dec 17",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "My Paper Scarf December 17 @ 2:45 pm - 3:45 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/my-paper-scarf/2026-12-17/",
+      "image": ""
+    },
+    {
+      "title": "Snowy Window Card Collage",
+      "date": "2026-12-18",
+      "date_label": "Dec 18",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Snowy Window Card Collage December 18 @ 10:30 am - 12:30 pm Snowy Window Card Collage Makerspace Cut, paste, collage, and color a cozy card and envelope using natural materials and mixed media – then gift it to someone you love.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/snowy-window-card-collage/2026-12-18/",
       "image": ""
     }
   ]
