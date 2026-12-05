@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:01:23-05:00",
+  "updated_at": "2026-12-04T22:37:49-05:00",
   "events": [
     {
       "title": "Winter Wooden Cottage Scenes",
@@ -863,6 +863,38 @@
       "description": "My Paper Scarf December 18 @ 2:45 pm - 3:45 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/my-paper-scarf/2026-12-18/",
+      "image": ""
+    },
+    {
+      "title": "Read-aloud and Interactive Workshop: Brave New Ballet with author Robyn McGrath, Les Ballets Trockadero de Monte Carlo, and The Joyce",
+      "date": "2026-12-19",
+      "date_label": "Dec 19",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Workshop",
+      "price_type": "paid",
+      "description": "Read-aloud and Interactive Workshop: Brave New Ballet with author Robyn McGrath, Les Ballets Trockadero de Monte Carlo, and The Joyce December 19 @ 10:30 am - 11:15 am Read-aloud and Interactive Workshop: Brave New Ballet with author Robyn McGrath, Les Ballets Trockadero de Monte Carlo, and The Joyce Inside Art Join us for a read-aloud and interactive workshop!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/read-aloud-and-interactive-workshop-brave-new-ballet-with-author-robyn-mcgrath-les-ballets-trockadero-de-monte-carlo-and-the-joyce/2026-12-19/1/",
+      "image": ""
+    },
+    {
+      "title": "My Paper Scarf",
+      "date": "2026-12-19",
+      "date_label": "Dec 19",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "My Paper Scarf December 19 @ 11:15 am - 12:15 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/my-paper-scarf/2026-12-19/1/",
       "image": ""
     }
   ]
