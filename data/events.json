@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:46:25-05:00",
+  "updated_at": "2026-12-05T22:12:02-05:00",
   "events": [
     {
       "title": "Life-Size Winter Metropolis Installation with Cardboard Artist Dan Jones",
@@ -879,6 +879,38 @@
       "description": "Winter Metropolis December 19 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and … Continued",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-19/",
+      "image": ""
+    },
+    {
+      "title": "My Paper Scarf",
+      "date": "2026-12-19",
+      "date_label": "Dec 19",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "My Paper Scarf December 19 @ 2:45 pm - 3:45 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/my-paper-scarf/2026-12-19/2/",
+      "image": ""
+    },
+    {
+      "title": "My Paper Scarf",
+      "date": "2026-12-20",
+      "date_label": "Dec 20",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "My Paper Scarf December 20 @ 11:15 am - 12:15 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/my-paper-scarf/2026-12-20/1/",
       "image": ""
     }
   ]
