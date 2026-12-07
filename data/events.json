@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:42:51-05:00",
+  "updated_at": "2026-12-06T22:24:44-05:00",
   "events": [
     {
       "title": "Dancing Dreidels",
@@ -879,6 +879,54 @@
       "description": "Workshop: Gelli Print Cards with artist Lillian Young* December 20 @ 2:00 pm - 4:30 pm Workshop: Gelli Print Cards with artist Lillian Young PlayWorks Classroom Roll colorful paints onto squishy gel printing plates, then press textured objects into the paint to create playful patterns.",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/workshop-gelli-print-cards-with-artist-lillian-young/2026-12-20/",
+      "image": ""
+    },
+    {
+      "title": "My Paper Scarf",
+      "date": "2026-12-20",
+      "date_label": "Dec 20",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "My Paper Scarf December 20 @ 2:45 pm - 3:45 pm My Paper Scarf PlayWorks Test your weaving skills by threading tassels through each end of a paper scarf.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/my-paper-scarf/2026-12-20/2/",
+      "image": ""
+    },
+    {
+      "title": "Museum Closed",
+      "date": "2026-12-21",
+      "date_label": "Dec 21",
+      "time": "",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Museum Closed December 21 Closure",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/museum-closed-12212026/",
+      "image": ""
+    },
+    {
+      "title": "Silly Sweater Design",
+      "date": "2026-12-22",
+      "date_label": "Dec 22",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Silly Sweater Design December 22 @ 10:30 am - 12:30 pm Silly Sweater Design Makerspace Inspired by Christmas decor, bulbs, and carols, have a laugh while designing a silly holiday sweater using felt, pom poms, tinsel, gems, and other 3D materials!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/silly-sweater-design/2026-12-22/",
       "image": ""
     }
   ]
