@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:39:29-05:00",
+  "updated_at": "2026-12-08T16:56:01-05:00",
   "events": [
     {
       "title": "Dancing Dreidels",
@@ -880,6 +880,70 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-22/",
       "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "Oh, Christmas Tree! Oh, Christmas Tree!",
+      "date": "2026-12-22",
+      "date_label": "Dec 22",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Oh, Christmas Tree! Oh, Christmas Tree! December 22 @ 2:45 pm - 3:45 pm Oh, Christmas Tree! Oh, Christmas Tree! PlayWorks Explore the different colors and shapes of Christmas as we add ornaments and garland to a very special CMOM Christmas tree.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/oh-christmas-tree-oh-christmas-tree/2026-12-22/",
+      "image": ""
+    },
+    {
+      "title": "Silly Sweater Design",
+      "date": "2026-12-23",
+      "date_label": "Dec 23",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Silly Sweater Design December 23 @ 10:30 am - 12:30 pm Silly Sweater Design Makerspace Inspired by Christmas decor, bulbs, and carols, have a laugh while designing a silly holiday sweater using felt, pom poms, tinsel, gems, and other 3D materials!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/silly-sweater-design/2026-12-23/",
+      "image": ""
+    },
+    {
+      "title": "Winter Metropolis",
+      "date": "2026-12-23",
+      "date_label": "Dec 23",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Science",
+      "price_type": "paid",
+      "description": "Winter Metropolis December 23 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and joyful holiday scenes that reflect this special time of the year!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/winter-metropolis/2026-12-23/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "Oh, Christmas Tree! Oh, Christmas Tree!",
+      "date": "2026-12-23",
+      "date_label": "Dec 23",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Oh, Christmas Tree! Oh, Christmas Tree! December 23 @ 2:45 pm - 3:45 pm Oh, Christmas Tree! Oh, Christmas Tree! PlayWorks Explore the different colors and shapes of Christmas as we add ornaments and garland to a very special CMOM Christmas tree.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/oh-christmas-tree-oh-christmas-tree/2026-12-23/",
+      "image": ""
     }
   ]
 }
