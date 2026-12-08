@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:48:12-05:00",
+  "updated_at": "2026-12-08T02:39:29-05:00",
   "events": [
-    {
-      "title": "Museum Closed",
-      "date": "2026-12-07",
-      "date_label": "Dec 7",
-      "time": "",
-      "area": "Manhattan",
-      "borough": "Manhattan",
-      "venue": "Children's Museum of Manhattan",
-      "age_group": "0-5",
-      "genre": "Other",
-      "price_type": "paid",
-      "description": "Museum Closed December 7 Closure",
-      "source": "Children's Museum of Manhattan",
-      "url": "https://cmom.org/event/museum-closed-12072026/",
-      "image": ""
-    },
     {
       "title": "Dancing Dreidels",
       "date": "2026-12-08",
@@ -880,6 +864,22 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/silly-sweater-design/2026-12-22/",
       "image": ""
+    },
+    {
+      "title": "Winter Metropolis",
+      "date": "2026-12-22",
+      "date_label": "Dec 22",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Science",
+      "price_type": "paid",
+      "description": "Winter Metropolis December 22 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/winter-metropolis/2026-12-22/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
     }
   ]
 }
