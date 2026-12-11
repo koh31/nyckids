@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:22:10-05:00",
+  "updated_at": "2026-12-10T22:22:43-05:00",
   "events": [
     {
       "title": "Evergreen Exchange Ornaments",
@@ -864,6 +864,54 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-24/",
       "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "Oh, Christmas Tree! Oh, Christmas Tree!",
+      "date": "2026-12-24",
+      "date_label": "Dec 24",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Oh, Christmas Tree! Oh, Christmas Tree! December 24 @ 2:45 pm - 3:45 pm Oh, Christmas Tree! Oh, Christmas Tree! PlayWorks Explore the different colors and shapes of Christmas as we add ornaments and garland to a very special CMOM Christmas tree.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/oh-christmas-tree-oh-christmas-tree/2026-12-24/2/",
+      "image": ""
+    },
+    {
+      "title": "Museum Closed",
+      "date": "2026-12-25",
+      "date_label": "Dec 25",
+      "time": "",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Museum Closed December 25 Closure",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/museum-closed-12252026/",
+      "image": ""
+    },
+    {
+      "title": "Performance: New York Holiday Singers Christmas Carols",
+      "date": "2026-12-26",
+      "date_label": "Dec 26",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Performance: New York Holiday Singers Christmas Carols December 26 @ 10:30 am - 12:00 pm Performance: New York Holiday Singers Christmas Carols Inside Art Join the New York Holiday Singers Quartet for jazzy versions of Christmas classics!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/performance-new-york-holiday-singers-christmas-carols/2026-12-26/",
+      "image": ""
     }
   ]
 }
