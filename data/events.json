@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:50:11-05:00",
+  "updated_at": "2026-12-12T20:59:10-05:00",
   "events": [
     {
       "title": "The Mitten by Jan Brett inspired Sensory Bin",
@@ -864,6 +864,70 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-26/",
       "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "Oh, Christmas Tree! Oh, Christmas Tree!",
+      "date": "2026-12-26",
+      "date_label": "Dec 26",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Oh, Christmas Tree! Oh, Christmas Tree! December 26 @ 2:45 pm - 3:45 pm Oh, Christmas Tree! Oh, Christmas Tree! PlayWorks Explore the different colors and shapes of Christmas as we add ornaments and garland to a very special CMOM Christmas tree.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/oh-christmas-tree-oh-christmas-tree/2026-12-26/2/",
+      "image": ""
+    },
+    {
+      "title": "Kwanza Celebration with Forces of Nature Dance Theatre",
+      "date": "2026-12-27",
+      "date_label": "Dec 27",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Performance",
+      "price_type": "paid",
+      "description": "Kwanza Celebration with Forces of Nature Dance Theatre December 27 @ 10:30 am - 11:00 am Kwanza Celebration with Forces of Nature Dance Theatre Inside Art Members of the Forces of Nature Dance Theatre will present a lively dance and drum performance rooted in African and African-American cultural traditions celebrating and honoring the Nguzo Saba, seven … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/kwanza-celebration-with-forces-of-nature-dance-theatre/2026-12-27/1/",
+      "image": ""
+    },
+    {
+      "title": "Weaving my Mkeka",
+      "date": "2026-12-27",
+      "date_label": "Dec 27",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Weaving my Mkeka December 27 @ 11:15 am - 12:15 pm Weaving my Mkeka PlayWorks Weave strips of foam paper together to create a special mat!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/weaving-my-mkeka/2026-12-27/1/",
+      "image": ""
+    },
+    {
+      "title": "Kwanza Celebration with Forces of Nature Dance Theatre",
+      "date": "2026-12-27",
+      "date_label": "Dec 27",
+      "time": "11:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Performance",
+      "price_type": "paid",
+      "description": "Kwanza Celebration with Forces of Nature Dance Theatre December 27 @ 11:30 am - 12:00 pm Kwanza Celebration with Forces of Nature Dance Theatre Inside Art Members of the Forces of Nature Dance Theatre will present a lively dance and drum performance rooted in African and African-American cultural traditions celebrating and honoring the Nguzo Saba, seven … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/kwanza-celebration-with-forces-of-nature-dance-theatre/2026-12-27/2/",
+      "image": ""
     }
   ]
 }
