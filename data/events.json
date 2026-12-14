@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:39:01-05:00",
+  "updated_at": "2026-12-13T20:52:21-05:00",
   "events": [
     {
       "title": "Evergreen Exchange Ornaments",
@@ -864,6 +864,86 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/kwanza-celebration-with-forces-of-nature-dance-theatre/2026-12-27/2/",
       "image": ""
+    },
+    {
+      "title": "Winter Metropolis",
+      "date": "2026-12-27",
+      "date_label": "Dec 27",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Science",
+      "price_type": "paid",
+      "description": "Winter Metropolis December 27 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/winter-metropolis/2026-12-27/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "Weaving my Mkeka",
+      "date": "2026-12-27",
+      "date_label": "Dec 27",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Weaving my Mkeka December 27 @ 2:45 pm - 3:45 pm Weaving my Mkeka PlayWorks Weave strips of foam paper together to create a special mat!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/weaving-my-mkeka/2026-12-27/2/",
+      "image": ""
+    },
+    {
+      "title": "Prints of Wisdom: Adinkra Art",
+      "date": "2026-12-28",
+      "date_label": "Dec 28",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Prints of Wisdom: Adinkra Art December 28 @ 10:30 am - 12:30 pm Prints of Wisdom: Adinkra Art Makerspace Create your own print using shapes that inspire you!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/prints-of-wisdom-adinkra-art/2026-12-28/",
+      "image": ""
+    },
+    {
+      "title": "Weaving my Mkeka",
+      "date": "2026-12-28",
+      "date_label": "Dec 28",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Weaving my Mkeka December 28 @ 11:15 am - 12:15 pm Weaving my Mkeka PlayWorks Weave strips of foam paper together to create a special mat!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/weaving-my-mkeka/2026-12-28/1/",
+      "image": ""
+    },
+    {
+      "title": "Winter Metropolis",
+      "date": "2026-12-28",
+      "date_label": "Dec 28",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Science",
+      "price_type": "paid",
+      "description": "Winter Metropolis December 28 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/winter-metropolis/2026-12-28/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
     }
   ]
 }
