@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-14T04:58:34-05:00",
+  "updated_at": "2026-12-15T02:37:46-05:00",
   "events": [
-    {
-      "title": "Museum Closed",
-      "date": "2026-12-14",
-      "date_label": "Dec 14",
-      "time": "",
-      "area": "Manhattan",
-      "borough": "Manhattan",
-      "venue": "Children's Museum of Manhattan",
-      "age_group": "0-5",
-      "genre": "Other",
-      "price_type": "paid",
-      "description": "Museum Closed December 14 Closure",
-      "source": "Children's Museum of Manhattan",
-      "url": "https://cmom.org/event/museum-closed-12142026/",
-      "image": ""
-    },
     {
       "title": "Holiday Circle Time with Ida Metsberg",
       "date": "2026-12-15",
@@ -816,6 +800,22 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-28/",
       "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "Weaving my Mkeka",
+      "date": "2026-12-28",
+      "date_label": "Dec 28",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Weaving my Mkeka December 28 @ 2:45 pm - 3:45 pm Weaving my Mkeka PlayWorks Weave strips of foam paper together to create a special mat!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/weaving-my-mkeka/2026-12-28/2/",
+      "image": ""
     }
   ]
 }
