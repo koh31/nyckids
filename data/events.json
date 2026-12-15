@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:37:46-05:00",
+  "updated_at": "2026-12-15T11:00:15-05:00",
   "events": [
     {
       "title": "Holiday Circle Time with Ida Metsberg",
@@ -815,6 +815,22 @@
       "description": "Weaving my Mkeka December 28 @ 2:45 pm - 3:45 pm Weaving my Mkeka PlayWorks Weave strips of foam paper together to create a special mat!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/weaving-my-mkeka/2026-12-28/2/",
+      "image": ""
+    },
+    {
+      "title": "Performance: Bombazo",
+      "date": "2026-12-29",
+      "date_label": "Dec 29",
+      "time": "11:00 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Performance",
+      "price_type": "paid",
+      "description": "Performance: Bombazo December 29 @ 11:00 am - 11:30 am Performance: Bombazo Inside Art Watch an engaging performance about Three Kings.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/performance-bombazo/2026-12-29/",
       "image": ""
     }
   ]
