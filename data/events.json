@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:00:15-05:00",
+  "updated_at": "2026-12-15T23:44:33-05:00",
   "events": [
     {
       "title": "Holiday Circle Time with Ida Metsberg",
@@ -832,6 +832,54 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/performance-bombazo/2026-12-29/",
       "image": ""
+    },
+    {
+      "title": "New Year’s Wearable Art",
+      "date": "2026-12-29",
+      "date_label": "Dec 29",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "New Year’s Wearable Art December 29 @ 11:15 am - 12:15 pm New Year’s Wearable Art Discovery Classroom Decorate your own party hats to ring in the New Year!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/new-years-wearable-art/2026-12-29/1/",
+      "image": ""
+    },
+    {
+      "title": "Workshop: Bombazo",
+      "date": "2026-12-29",
+      "date_label": "Dec 29",
+      "time": "11:45 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Performance",
+      "price_type": "paid",
+      "description": "Workshop: Bombazo December 29 @ 11:45 am - 12:15 pm Workshop: Bombazo Inside Art Join us for a workshop with Bombazo Dance Co.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/workshop-bombazo/2026-12-29/",
+      "image": ""
+    },
+    {
+      "title": "Winter Metropolis",
+      "date": "2026-12-29",
+      "date_label": "Dec 29",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Science",
+      "price_type": "paid",
+      "description": "Winter Metropolis December 29 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/winter-metropolis/2026-12-29/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
     }
   ]
 }
