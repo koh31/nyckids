@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:49:52-05:00",
+  "updated_at": "2026-12-16T14:54:55-05:00",
   "events": [
     {
       "title": "Snowy Window Card Collage",
@@ -816,6 +816,22 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-29/",
       "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "New Year’s Wearable Art",
+      "date": "2026-12-29",
+      "date_label": "Dec 29",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "New Year’s Wearable Art December 29 @ 2:45 pm - 3:45 pm New Year’s Wearable Art Discovery Classroom Decorate your own party hats to ring in the New Year!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/new-years-wearable-art/2026-12-29/2/",
+      "image": ""
     }
   ]
 }
