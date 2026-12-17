@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:54:55-05:00",
+  "updated_at": "2026-12-16T21:20:07-05:00",
   "events": [
     {
       "title": "Snowy Window Card Collage",
@@ -831,6 +831,38 @@
       "description": "New Year’s Wearable Art December 29 @ 2:45 pm - 3:45 pm New Year’s Wearable Art Discovery Classroom Decorate your own party hats to ring in the New Year!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/new-years-wearable-art/2026-12-29/2/",
+      "image": ""
+    },
+    {
+      "title": "Performance: Suzi and Benjamin",
+      "date": "2026-12-30",
+      "date_label": "Dec 30",
+      "time": "11:00 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Performance: Suzi and Benjamin December 30 @ 11:00 am - 11:30 am Performance: Suzi and Benjamin Inside Art Join Suzi and Benjamin for a concert featuring some brand new songs!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/performance-suzi-and-benjamin/2026-12-30/1/",
+      "image": ""
+    },
+    {
+      "title": "New Year’s Wearable Art",
+      "date": "2026-12-30",
+      "date_label": "Dec 30",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "New Year’s Wearable Art December 30 @ 11:15 am - 12:15 pm New Year’s Wearable Art Discovery Classroom Decorate your own party hats to ring in the New Year!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/new-years-wearable-art/2026-12-30/1/",
       "image": ""
     }
   ]
