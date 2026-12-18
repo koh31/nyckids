@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:30:31-05:00",
+  "updated_at": "2026-12-17T20:28:01-05:00",
   "events": [
     {
       "title": "Snowy Window Card Collage",
@@ -658,6 +658,22 @@
       "image": ""
     },
     {
+      "title": "Stamp, Print, Tell a Story! With Artist Ebony Bolt",
+      "date": "2026-12-28",
+      "date_label": "Dec 28",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "Stamp, Print, Tell a Story! With Artist Ebony Bolt December 28 @ 10:30 am - 11:00 am Stamp, Print, Tell a Story! With Artist Ebony Bolt Discovery Classroom Celebrate Kwanzaa with a colorful printmaking adventure! Experiment with red, black, and green paint, create your own stamps, and decorate a tote bag with playful patterns inspired by Adinkra symbols … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/stamp-print-tell-a-story-with-artist-ebony-bolt/2026-12-28/1/",
+      "image": ""
+    },
+    {
       "title": "Weaving my Mkeka",
       "date": "2026-12-28",
       "date_label": "Dec 28",
@@ -671,6 +687,22 @@
       "description": "Weaving my Mkeka December 28 @ 11:15 am - 12:15 pm Weaving my Mkeka PlayWorks Weave strips of foam paper together to create a special mat!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/weaving-my-mkeka/2026-12-28/1/",
+      "image": ""
+    },
+    {
+      "title": "Stamp, Print, Tell a Story! With Artist Ebony Bolt",
+      "date": "2026-12-28",
+      "date_label": "Dec 28",
+      "time": "11:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "Stamp, Print, Tell a Story! With Artist Ebony Bolt December 28 @ 11:30 am - 12:00 pm Stamp, Print, Tell a Story! With Artist Ebony Bolt Discovery Classroom Celebrate Kwanzaa with a colorful printmaking adventure! Experiment with red, black, and green paint, create your own stamps, and decorate a tote bag with playful patterns inspired by Adinkra symbols … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/stamp-print-tell-a-story-with-artist-ebony-bolt/2026-12-28/2/",
       "image": ""
     },
     {
@@ -816,6 +848,38 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/new-years-wearable-art/2026-12-30/1/",
       "image": ""
+    },
+    {
+      "title": "Performance: Suzi and Benjamin",
+      "date": "2026-12-30",
+      "date_label": "Dec 30",
+      "time": "12:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Performance: Suzi and Benjamin December 30 @ 12:00 pm - 12:30 pm Performance: Suzi and Benjamin Inside Art Join Suzi and Benjamin for a concert featuring some brand new songs!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/performance-suzi-and-benjamin/2026-12-30/2/",
+      "image": ""
+    },
+    {
+      "title": "Winter Metropolis",
+      "date": "2026-12-30",
+      "date_label": "Dec 30",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Science",
+      "price_type": "paid",
+      "description": "Winter Metropolis December 30 @ 2:00 pm - 4:15 pm Winter Metropolis Inside Art Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and … Continued",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/winter-metropolis/2026-12-30/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
     }
   ]
 }
