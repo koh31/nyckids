@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:13:19-05:00",
+  "updated_at": "2026-12-18T20:14:50-05:00",
   "events": [
     {
       "title": "Snowy Window Card Collage",
@@ -832,6 +832,54 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/winter-metropolis/2026-12-30/",
       "image": "https://cmom.org/wp-content/uploads/2026/11/FORWEBSITE-RESIZED-Winter-Metropolis_Website-Banner-Large.jpg"
+    },
+    {
+      "title": "New Year’s Wearable Art",
+      "date": "2026-12-30",
+      "date_label": "Dec 30",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "New Year’s Wearable Art December 30 @ 2:45 pm - 3:45 pm New Year’s Wearable Art Discovery Classroom Decorate your own party hats to ring in the New Year!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/new-years-wearable-art/2026-12-30/2/",
+      "image": ""
+    },
+    {
+      "title": "New Year’s Wearable Art",
+      "date": "2026-12-31",
+      "date_label": "Dec 31",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "New Year’s Wearable Art December 31 @ 10:30 am - 3:30 pm New Year’s Wearable Art Discovery Classroom Decorate your own party hats to ring in the New Year!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/new-years-wearable-art/2026-12-31/",
+      "image": ""
+    },
+    {
+      "title": "CMOM’s Annual New Year’s Eve Ball Drop!",
+      "date": "2026-12-31",
+      "date_label": "Dec 31",
+      "time": "12:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "CMOM’s Annual New Year’s Eve Ball Drop! December 31 @ 12:00 pm - 12:30 pm CMOM’s Annual New Year’s Eve Ball Drop! Inside Art End 2026 on a high note surrounded by a special collaborative winter world families built together all month long at CMOM! Ring in the new year with music, movement, confetti, dancing, and our annual daytime countdown celebration.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/cmoms-annual-new-years-eve-ball-drop/2026-12-31/3/",
+      "image": "https://cmom.org/wp-content/uploads/2026/05/BJH14190_Ben_Hider_241231-2_11zon_11zon-scaled.webp"
     }
   ]
 }
