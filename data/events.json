@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:27:27-05:00",
+  "updated_at": "2026-12-19T19:54:05-05:00",
   "events": [
     {
       "title": "Read-aloud and Interactive Workshop: Brave New Ballet with author Robyn McGrath, Les Ballets Trockadero de Monte Carlo, and The Joyce",
@@ -832,6 +832,86 @@
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/cmoms-annual-new-years-eve-ball-drop/2026-12-31/3/",
       "image": "https://cmom.org/wp-content/uploads/2026/05/BJH14190_Ben_Hider_241231-2_11zon_11zon-scaled.webp"
+    },
+    {
+      "title": "CMOM’s Annual New Year’s Eve Ball Drop!",
+      "date": "2026-12-31",
+      "date_label": "Dec 31",
+      "time": "1:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "CMOM’s Annual New Year’s Eve Ball Drop! December 31 @ 1:00 pm - 1:30 pm CMOM’s Annual New Year’s Eve Ball Drop! Inside Art End 2026 on a high note surrounded by a special collaborative winter world families built together all month long at CMOM! Ring in the new year with music, movement, confetti, dancing, and our annual daytime countdown celebration.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/cmoms-annual-new-years-eve-ball-drop/2026-12-31/4/",
+      "image": "https://cmom.org/wp-content/uploads/2026/05/BJH14190_Ben_Hider_241231-2_11zon_11zon-scaled.webp"
+    },
+    {
+      "title": "Museum Closed",
+      "date": "2027-01-01",
+      "date_label": "Jan 1",
+      "time": "",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Museum Closed January 1, 2027 Closure",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/museum-closed-01012027/",
+      "image": ""
+    },
+    {
+      "title": "Puppet Play, Singalong, and Games with Chickenshed NYC",
+      "date": "2027-01-02",
+      "date_label": "Jan 2",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Puppet Play, Singalong, and Games with Chickenshed NYC January 2, 2027 @ 10:30 am - 11:00 am Puppet Play, Singalong, and Games with Chickenshed NYC PlayWorks Join us for a puppet bonanza with Chickenshed NYC where puppets come to life with our imagination! Meet fun and friendly puppets as we singalong, dance, and play games together.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/puppet-play-singalong-and-games-with-chickenshed-nyc/2027-01-02/1/",
+      "image": ""
+    },
+    {
+      "title": "Puppet Play, Singalong, and Games with Chickenshed NYC",
+      "date": "2027-01-02",
+      "date_label": "Jan 2",
+      "time": "11:00 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Music",
+      "price_type": "paid",
+      "description": "Puppet Play, Singalong, and Games with Chickenshed NYC January 2, 2027 @ 11:00 am - 11:30 am Puppet Play, Singalong, and Games with Chickenshed NYC PlayWorks Join us for a puppet bonanza with Chickenshed NYC where puppets come to life with our imagination! Meet fun and friendly puppets as we singalong, dance, and play games together.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/puppet-play-singalong-and-games-with-chickenshed-nyc/2027-01-02/2/",
+      "image": ""
+    },
+    {
+      "title": "Snowy City Collage",
+      "date": "2027-01-02",
+      "date_label": "Jan 2",
+      "time": "11:15 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Snowy City Collage January 2, 2027 @ 11:15 am - 12:15 pm Snowy City Collage PlayWorks Create a bustling snowy scene inspired by recycled picture books!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/snowy-city-collage-2/2027-01-02/1/",
+      "image": "https://cmom.org/wp-content/uploads/2026/11/webevvemntsdec202603f07.png"
     }
   ]
 }
