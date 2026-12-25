@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:14:42-05:00",
+  "updated_at": "2026-12-24T21:30:32-05:00",
   "events": [
     {
       "title": "Silly Sweater Design",
@@ -895,6 +895,70 @@
       "description": "Three Kings Kindness Crowns January 5, 2027 @ 2:00 pm - 4:15 pm Three Kings Kindness Crowns Makerspace Decorate a crown with reflective, gold foil to create wearable positive messages.",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/three-kings-kindness-crowns/2027-01-05/2/",
+      "image": ""
+    },
+    {
+      "title": "Mix and Roll Three Kings Bread",
+      "date": "2027-01-05",
+      "date_label": "Jan 5",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Mix and Roll Three Kings Bread January 5, 2027 @ 2:45 pm - 3:45 pm Mix and Roll Three Kings Bread PlayWorks Classroom Roll up your sleeves and mix baking ingredients to make the dough for Three Kings Bread!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/mix-and-roll-three-kings-bread/2027-01-05/",
+      "image": ""
+    },
+    {
+      "title": "Three Kings Kindness Crowns",
+      "date": "2027-01-06",
+      "date_label": "Jan 6",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Three Kings Kindness Crowns January 6, 2027 @ 10:30 am - 12:30 pm Three Kings Kindness Crowns Makerspace Decorate a crown with reflective, gold foil to create wearable positive messages.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/three-kings-kindness-crowns/2027-01-06/1/",
+      "image": ""
+    },
+    {
+      "title": "Three Kings Kindness Crowns",
+      "date": "2027-01-06",
+      "date_label": "Jan 6",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Three Kings Kindness Crowns January 6, 2027 @ 2:00 pm - 4:15 pm Three Kings Kindness Crowns Makerspace Decorate a crown with reflective, gold foil to create wearable positive messages.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/three-kings-kindness-crowns/2027-01-06/2/",
+      "image": ""
+    },
+    {
+      "title": "Mix and Roll Three Kings Bread",
+      "date": "2027-01-06",
+      "date_label": "Jan 6",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Mix and Roll Three Kings Bread January 6, 2027 @ 2:45 pm - 3:45 pm Mix and Roll Three Kings Bread PlayWorks Classroom Roll up your sleeves and mix baking ingredients to make the dough for Three Kings Bread!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/mix-and-roll-three-kings-bread/2027-01-06/",
       "image": ""
     }
   ]
