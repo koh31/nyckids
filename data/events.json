@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-25T21:17:45-05:00",
+  "updated_at": "2026-12-26T11:18:45-05:00",
   "events": [
-    {
-      "title": "Museum Closed",
-      "date": "2026-12-25",
-      "date_label": "Dec 25",
-      "time": "",
-      "area": "Manhattan",
-      "borough": "Manhattan",
-      "venue": "Children's Museum of Manhattan",
-      "age_group": "0-5",
-      "genre": "Other",
-      "price_type": "paid",
-      "description": "Museum Closed December 25 Closure",
-      "source": "Children's Museum of Manhattan",
-      "url": "https://cmom.org/event/museum-closed-12252026/",
-      "image": ""
-    },
     {
       "title": "Performance: New York Holiday Singers Christmas Carols",
       "date": "2026-12-26",
@@ -895,6 +879,22 @@
       "description": "Mix and Roll Three Kings Bread January 6, 2027 @ 2:45 pm - 3:45 pm Mix and Roll Three Kings Bread PlayWorks Classroom Roll up your sleeves and mix baking ingredients to make the dough for Three Kings Bread!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/mix-and-roll-three-kings-bread/2027-01-06/",
+      "image": ""
+    },
+    {
+      "title": "Hibernation Stations",
+      "date": "2027-01-07",
+      "date_label": "Jan 7",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Hibernation Stations January 7, 2027 @ 10:30 am - 12:30 pm Hibernation Stations Makerspace Learn about camouflage as we make snowy landscapes with hidden animal surprises inside.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/hibernation-stations/2027-01-07/1/",
       "image": ""
     }
   ]
