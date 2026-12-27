@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:18:45-05:00",
+  "updated_at": "2026-12-26T20:27:44-05:00",
   "events": [
     {
       "title": "Performance: New York Holiday Singers Christmas Carols",
@@ -895,6 +895,70 @@
       "description": "Hibernation Stations January 7, 2027 @ 10:30 am - 12:30 pm Hibernation Stations Makerspace Learn about camouflage as we make snowy landscapes with hidden animal surprises inside.",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/hibernation-stations/2027-01-07/1/",
+      "image": ""
+    },
+    {
+      "title": "Hibernation Stations",
+      "date": "2027-01-07",
+      "date_label": "Jan 7",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Hibernation Stations January 7, 2027 @ 2:00 pm - 4:15 pm Hibernation Stations Makerspace Learn about camouflage as we make snowy landscapes with hidden animal surprises inside.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/hibernation-stations/2027-01-07/2/",
+      "image": ""
+    },
+    {
+      "title": "Snowy Habitat Sensory Bin",
+      "date": "2027-01-07",
+      "date_label": "Jan 7",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Snowy Habitat Sensory Bin January 7, 2027 @ 2:45 pm - 3:45 pm Snowy Habitat Sensory Bin PlayWorks Explore a small winter habitat with your hands!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/snowy-habitat-sensory-bin/2027-01-07/",
+      "image": ""
+    },
+    {
+      "title": "Hibernation Stations",
+      "date": "2027-01-08",
+      "date_label": "Jan 8",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Hibernation Stations January 8, 2027 @ 10:30 am - 12:30 pm Hibernation Stations Makerspace Learn about camouflage as we make snowy landscapes with hidden animal surprises inside.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/hibernation-stations/2027-01-08/1/",
+      "image": ""
+    },
+    {
+      "title": "Hibernation Stations",
+      "date": "2027-01-08",
+      "date_label": "Jan 8",
+      "time": "2:00 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Hibernation Stations January 8, 2027 @ 2:00 pm - 4:15 pm Hibernation Stations Makerspace Learn about camouflage as we make snowy landscapes with hidden animal surprises inside.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/hibernation-stations/2027-01-08/2/",
       "image": ""
     }
   ]
