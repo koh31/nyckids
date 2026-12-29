@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:48:07-05:00",
+  "updated_at": "2026-12-28T23:12:35-05:00",
   "events": [
     {
       "title": "Prints of Wisdom: Adinkra Art",
@@ -911,6 +911,22 @@
       "description": "Snowy Habitat Sensory Bin January 10, 2027 @ 2:45 pm - 3:45 pm Snowy Habitat Sensory Bin PlayWorks Explore a small winter habitat with your hands!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/snowy-habitat-sensory-bin/2027-01-10/2/",
+      "image": ""
+    },
+    {
+      "title": "Museum Closed",
+      "date": "2027-01-11",
+      "date_label": "Jan 11",
+      "time": "",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Other",
+      "price_type": "paid",
+      "description": "Museum Closed January 11, 2027 Closure",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/museum-closed-01112027/",
       "image": ""
     }
   ]
