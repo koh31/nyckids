@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:52:15-05:00",
+  "updated_at": "2026-12-31T21:42:05-05:00",
   "events": [
     {
       "title": "New Year’s Wearable Art",
@@ -815,6 +815,38 @@
       "description": "Adopt a Puppy Stuffie January 15, 2027 @ 2:00 pm - 4:15 pm Adopt a Puppy Stuffie Makerspace Adopt and decorate your own puppy stuffie!",
       "source": "Children's Museum of Manhattan",
       "url": "https://cmom.org/event/adopt-a-puppy-stuffie/2027-01-15/2/",
+      "image": ""
+    },
+    {
+      "title": "Sewing Shapes Artwork",
+      "date": "2027-01-15",
+      "date_label": "Jan 15",
+      "time": "2:45 pm",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Art",
+      "price_type": "paid",
+      "description": "Sewing Shapes Artwork January 15, 2027 @ 2:45 pm - 3:45 pm Sewing Shapes Artwork PlayWorks Hand sew buttons of different sized shapes to fabric to create a one-of-a-kind piece as you practice identifying shapes.",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/sewing-shapes-artwork/2027-01-15/",
+      "image": ""
+    },
+    {
+      "title": "Read-aloud and Illustrator Workshop: Frida Kahlo and Her Animalitos with Illustrator John Parra",
+      "date": "2027-01-16",
+      "date_label": "Jan 16",
+      "time": "10:30 am",
+      "area": "Manhattan",
+      "borough": "Manhattan",
+      "venue": "Children's Museum of Manhattan",
+      "age_group": "0-5",
+      "genre": "Workshop",
+      "price_type": "paid",
+      "description": "Read-aloud and Illustrator Workshop: Frida Kahlo and Her Animalitos with Illustrator John Parra January 16, 2027 @ 10:30 am - 11:15 am Read-aloud and Illustrator Workshop: Frida Kahlo and Her Animalitos with Illustator John Parra Inside Art Join us for a special read-aloud and workshop with illustrator John Parra!",
+      "source": "Children's Museum of Manhattan",
+      "url": "https://cmom.org/event/read-aloud-and-illustrator-workshop-frida-kahlo-and-her-animalitos-with-illustator-john-parra/2027-01-16/",
       "image": ""
     }
   ]
